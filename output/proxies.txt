@@ -1,1 +1,2 @@
-
+vless://04716e85-9051-f320-8d18-a6e4396b80ac@xray-fqer2v7f-workspace-v5kuc1.cloady.io:443?fp=chrome&host=xray-fqer2v7f-workspace-v5kuc1.cloady.io&path=%2Fffeb22b7540ede98&security=tls&sni=xray-fqer2v7f-workspace-v5kuc1.cloady.io&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%202119 | 122ms | 🇺🇸 United States
+vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.74:443?&security=reality&flow=xtls-rprx-vision&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&fp=ios&sni=yahoo.com&type=tcp&headerType=none&host=yahoo.com&path=%2F#4Jadi-b684ccb52f | 19ms | 🇺🇸 United States
