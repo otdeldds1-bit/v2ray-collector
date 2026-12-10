@@ -1,1 +1,1 @@
-
+vless://1058c340-5e14-45ff-bd10-ebd64a225be2@185.18.250.2:443?host=worker3.nojisoj4574.workers.dev&path=%2Ffp%3Dfirefox&security=tls&sni=worker3.nojisoj4574.workers.dev&type=ws#%E2%98%81%EF%B8%8F%20Cloudflare%201744 | 6ms | 🇪🇸 Spain
